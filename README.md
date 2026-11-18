@@ -1,5 +1,7 @@
 # basaltnodes
 
+<p align="center"><img src="assets/logo.png" width="180" alt="basaltnodes logo"></p>
+
 Independent validator operator. Bare-metal and cloud nodes, Cosmos SDK and EVM
 chains, monitoring-first operations.
 
